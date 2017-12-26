@@ -1,3 +1,3 @@
 # [[ Telosys Eclipse Plugin |Home]]
-* [[ Installation |Setup]]
+* [[ Installation from Eclipse Marketplace]]
 * [[ Configuration |Configuration]]
